@@ -50,4 +50,4 @@ POST `http://localhost:8080/api/students`
 5. Open http://localhost:8080/api/students
 
 ## Author
-Kavati Raju
+REVANTH BHUKYA
